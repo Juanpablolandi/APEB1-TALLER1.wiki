@@ -8,8 +8,10 @@ Juan Pablo Landi Largo
 * Descargamos el JDK del repositorio de Orancle:![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/1.png?raw=true)
 
 * Instalamos el JDK: ![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/2.png?raw=true)
+![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/3.png?raw=true)
 
-* 
+* Descargamos ApacheBeans:
+
 
  
 
