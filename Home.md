@@ -16,7 +16,9 @@ Juan Pablo Landi Largo
 
 * Instalamos ApacheBeans: ![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/7.png?raw=true)
 ![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/8.png?raw=true)
+![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/9.png?raw=true)
 
+* 
 
 
 
