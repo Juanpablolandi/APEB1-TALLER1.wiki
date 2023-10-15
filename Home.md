@@ -1,6 +1,6 @@
-_**# UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA**_
+# _**# UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA**_
 
-## INTRODUCCIÓN A LA PROGRAMACIÓN
+### ## INTRODUCCIÓN A LA PROGRAMACIÓN
 
 Juan Pablo Landi Largo
 
@@ -28,6 +28,7 @@ Juan Pablo Landi Largo
 **_OBSERVACIONES:_**
 Como estudiante recalco algunas complicaciones que tuve al momento de realizar este taller, uno de esos fue que mi computador no reconocía el JDK instalado, debido a que era muy avanzado para mi laptop, ese problema no me dejaba completar el trabajo, pero al darme cuenta del error lo pude solucionar descargando versiones anteriores del JDK para que así funcione correctamente
 
+![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/15.png?raw=true)
 
 
 
