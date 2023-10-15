@@ -7,8 +7,9 @@ Juan Pablo Landi Largo
 1. **INSTALACIÓN DEL LENGUAJE DE ALOT NIVEL: JAVA**
 * Descargamos el JDK del repositorio de Orancle:![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/1.png?raw=true)
 
-* Instalamos el JDK: 
+* Instalamos el JDK: ![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/2.png?raw=true)
 
+* 
 
  
 
