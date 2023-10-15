@@ -23,7 +23,12 @@ Juan Pablo Landi Largo
 * Abrimos ApacheBeans: ![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/12.png?raw=true)
 ![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/13.png?raw=true)
 
-* Programamos por primera vez: 
+* Programamos por primera vez: ![](https://github.com/Juanpablolandi/APEB1-TALLER1/blob/main/14.png?raw=true)
+
+**_OBSERVACIONES:_**
+Como estudiante recalco algunas complicaciones que tuve al momento de realizar este taller, uno de esos fue que mi computador no reconocía el JDK instalado, debido a que era muy avanzado para mi laptop, ese problema no me dejaba completar el trabajo, pero al darme cuenta del error lo pude solucionar descargando versiones anteriores del JDK para que así funcione correctamente
+
+
 
 
 
